@@ -1,7 +1,18 @@
 {
   "558514": {
-    "status": "TIMED",
-    "score": {},
+    "status": "FINISHED",
+    "score": {
+      "winner": "AWAY_TEAM",
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": 1,
+        "away": 2
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 2
+      }
+    },
     "minute": "",
     "utcDate": "2026-11-28T17:00:00Z"
   },
