@@ -39,7 +39,8 @@
       "formDetail": "FC Internazionale Milano 5/5 + Genoa CFC 4/5 recent games over 1.5 \u2022 expected goals 2.11-1.13",
       "explanation": "FC Internazionale Milano 5/5 + Genoa CFC 4/5 recent games over 1.5 \u2022 expected goals 2.11-1.13",
       "reason": "FC Internazionale Milano 5/5 + Genoa CFC 4/5 recent games over 1.5 \u2022 expected goals 2.11-1.13",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "4-0"
     },
     {
       "id": 564762,
@@ -58,7 +59,8 @@
       "formDetail": "Real Madrid CF 5/5 + Deportivo Alav\u00e9s 4/5 recent games over 1.5 \u2022 expected goals 2.56-0.74",
       "explanation": "Real Madrid CF 5/5 + Deportivo Alav\u00e9s 4/5 recent games over 1.5 \u2022 expected goals 2.56-0.74",
       "reason": "Real Madrid CF 5/5 + Deportivo Alav\u00e9s 4/5 recent games over 1.5 \u2022 expected goals 2.56-0.74",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "1-2"
     }
   ]
 }
