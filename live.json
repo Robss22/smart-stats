@@ -1,16 +1,16 @@
 {
   "564766": {
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "score": {
       "winner": "AWAY_TEAM",
       "duration": "REGULAR",
       "fullTime": {
         "home": 1,
-        "away": 2
+        "away": 5
       },
       "halfTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     },
     "minute": "",
@@ -18,13 +18,35 @@
   },
   "565871": {
     "status": "TIMED",
-    "score": {},
+    "score": {
+      "winner": null,
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": null,
+        "away": null
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      }
+    },
     "minute": "",
     "utcDate": "2026-11-29T16:30:00Z"
   },
   "558512": {
-    "status": "TIMED",
-    "score": {},
+    "status": "FINISHED",
+    "score": {
+      "winner": "HOME_TEAM",
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": 4,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 3,
+        "away": 0
+      }
+    },
     "minute": "",
     "utcDate": "2026-11-29T17:00:00Z"
   }

@@ -19,7 +19,8 @@
       "formDetail": "RC Deportivo La Coru\u00f1a 3/5 + FC Barcelona 5/5 recent games over 1.5 \u2022 expected goals 1.19-2.33",
       "explanation": "RC Deportivo La Coru\u00f1a 3/5 + FC Barcelona 5/5 recent games over 1.5 \u2022 expected goals 1.19-2.33",
       "reason": "RC Deportivo La Coru\u00f1a 3/5 + FC Barcelona 5/5 recent games over 1.5 \u2022 expected goals 1.19-2.33",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "1-5"
     },
     {
       "id": 565871,
@@ -57,7 +58,8 @@
       "formDetail": "AS Roma 5/5 + AC Monza 4/5 recent games over 1.5 \u2022 expected goals 2.93-1.09",
       "explanation": "AS Roma 5/5 + AC Monza 4/5 recent games over 1.5 \u2022 expected goals 2.93-1.09",
       "reason": "AS Roma 5/5 + AC Monza 4/5 recent games over 1.5 \u2022 expected goals 2.93-1.09",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "4-0"
     }
   ]
 }
