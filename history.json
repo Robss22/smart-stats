@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-11-29",
+    "picks": [
+      {
+        "id": 564766,
+        "match": "RC Deportivo La Coru\u00f1a vs FC Barcelona",
+        "competition": "Primera Division",
+        "utcDate": "2026-11-29T15:15:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 85,
+        "fairOdds": 1.18,
+        "result": "PENDING"
+      },
+      {
+        "id": 565871,
+        "match": "TSG 1899 Hoffenheim vs FC Augsburg",
+        "competition": "Bundesliga",
+        "utcDate": "2026-11-29T16:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 93,
+        "fairOdds": 1.07,
+        "result": "PENDING"
+      },
+      {
+        "id": 558512,
+        "match": "AS Roma vs AC Monza",
+        "competition": "Serie A",
+        "utcDate": "2026-11-29T17:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 91,
+        "fairOdds": 1.1,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "picks": [
       {
