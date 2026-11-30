@@ -17,17 +17,17 @@
     "utcDate": "2026-11-29T15:15:00Z"
   },
   "565871": {
-    "status": "TIMED",
+    "status": "FINISHED",
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "duration": "REGULAR",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       },
       "halfTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       }
     },
     "minute": "",
