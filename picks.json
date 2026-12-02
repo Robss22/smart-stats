@@ -1,5 +1,63 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T19:56:36+00:00",
-  "picks": []
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T03:57:06+00:00",
+  "picks": [
+    {
+      "id": 564855,
+      "match": "Real Sociedad de F\u00fatbol vs Real Madrid CF",
+      "competition": "Primera Division",
+      "utcDate": "2026-12-02T18:00:00Z",
+      "time": "2026-12-02T18:00:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 84,
+      "confidence": 84,
+      "percent": 84,
+      "xg": 3.05,
+      "fairOdds": 1.2,
+      "formDetail": "Real Sociedad de F\u00fatbol 4/5 + Real Madrid CF 5/5 recent games over 1.5 \u2022 expected goals 1.20-1.85",
+      "explanation": "Real Sociedad de F\u00fatbol 4/5 + Real Madrid CF 5/5 recent games over 1.5 \u2022 expected goals 1.20-1.85",
+      "reason": "Real Sociedad de F\u00fatbol 4/5 + Real Madrid CF 5/5 recent games over 1.5 \u2022 expected goals 1.20-1.85",
+      "result": "PENDING"
+    },
+    {
+      "id": 560665,
+      "match": "Chelsea FC vs Crystal Palace FC",
+      "competition": "Premier League",
+      "utcDate": "2026-12-02T19:30:00Z",
+      "time": "2026-12-02T19:30:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 89,
+      "confidence": 89,
+      "percent": 89,
+      "xg": 3.78,
+      "fairOdds": 1.12,
+      "formDetail": "Chelsea FC 4/5 + Crystal Palace FC 5/5 recent games over 1.5 \u2022 expected goals 2.43-1.35",
+      "explanation": "Chelsea FC 4/5 + Crystal Palace FC 5/5 recent games over 1.5 \u2022 expected goals 2.43-1.35",
+      "reason": "Chelsea FC 4/5 + Crystal Palace FC 5/5 recent games over 1.5 \u2022 expected goals 2.43-1.35",
+      "result": "PENDING"
+    },
+    {
+      "id": 564857,
+      "match": "FC Barcelona vs Club Atl\u00e9tico de Madrid",
+      "competition": "Primera Division",
+      "utcDate": "2026-12-02T20:30:00Z",
+      "time": "2026-12-02T20:30:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 90,
+      "confidence": 90,
+      "percent": 90,
+      "xg": 3.84,
+      "fairOdds": 1.11,
+      "formDetail": "FC Barcelona 5/5 + Club Atl\u00e9tico de Madrid 4/5 recent games over 1.5 \u2022 expected goals 2.09-1.74",
+      "explanation": "FC Barcelona 5/5 + Club Atl\u00e9tico de Madrid 4/5 recent games over 1.5 \u2022 expected goals 2.09-1.74",
+      "reason": "FC Barcelona 5/5 + Club Atl\u00e9tico de Madrid 4/5 recent games over 1.5 \u2022 expected goals 2.09-1.74",
+      "result": "PENDING"
+    }
+  ]
 }

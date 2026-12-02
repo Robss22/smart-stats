@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-02",
+    "picks": [
+      {
+        "id": 564855,
+        "match": "Real Sociedad de F\u00fatbol vs Real Madrid CF",
+        "competition": "Primera Division",
+        "utcDate": "2026-12-02T18:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 84,
+        "fairOdds": 1.2,
+        "result": "PENDING"
+      },
+      {
+        "id": 560665,
+        "match": "Chelsea FC vs Crystal Palace FC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-02T19:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 89,
+        "fairOdds": 1.12,
+        "result": "PENDING"
+      },
+      {
+        "id": 564857,
+        "match": "FC Barcelona vs Club Atl\u00e9tico de Madrid",
+        "competition": "Primera Division",
+        "utcDate": "2026-12-02T20:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 90,
+        "fairOdds": 1.11,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "picks": [
       {
