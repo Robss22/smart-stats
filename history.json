@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-04",
+    "picks": [
+      {
+        "id": 565882,
+        "match": "FC Bayern M\u00fcnchen vs SC Paderborn 07",
+        "competition": "Bundesliga",
+        "utcDate": "2026-12-04T19:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 83,
+        "fairOdds": 1.21,
+        "result": "PENDING"
+      },
+      {
+        "id": 558502,
+        "match": "Bologna FC 1909 vs AS Roma",
+        "competition": "Serie A",
+        "utcDate": "2026-12-04T19:45:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 87,
+        "fairOdds": 1.14,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "picks": [
       {
