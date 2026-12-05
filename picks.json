@@ -39,7 +39,8 @@
       "formDetail": "Manchester United FC 5/5 + Coventry City FC 5/5 recent games over 1.5 \u2022 expected goals 1.93-1.31",
       "explanation": "Manchester United FC 5/5 + Coventry City FC 5/5 recent games over 1.5 \u2022 expected goals 1.93-1.31",
       "reason": "Manchester United FC 5/5 + Coventry City FC 5/5 recent games over 1.5 \u2022 expected goals 1.93-1.31",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "3-1"
     },
     {
       "id": 558501,
@@ -58,7 +59,8 @@
       "formDetail": "Frosinone Calcio 4/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 2.23-1.41",
       "explanation": "Frosinone Calcio 4/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 2.23-1.41",
       "reason": "Frosinone Calcio 4/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 2.23-1.41",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "4-4"
     }
   ]
 }
