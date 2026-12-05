@@ -10,7 +10,8 @@
         "market": "Over 1.5 Goals",
         "prob": 83,
         "fairOdds": 1.21,
-        "result": "PENDING"
+        "result": "LOST",
+        "finalScore": "1-0"
       },
       {
         "id": 558502,
@@ -20,7 +21,8 @@
         "market": "Over 1.5 Goals",
         "prob": 87,
         "fairOdds": 1.14,
-        "result": "PENDING"
+        "result": "LOST",
+        "finalScore": "1-0"
       }
     ]
   },

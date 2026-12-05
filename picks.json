@@ -19,7 +19,8 @@
       "formDetail": "FC Bayern M\u00fcnchen 4/5 + SC Paderborn 07 3/5 recent games over 1.5 \u2022 expected goals 2.86-0.81",
       "explanation": "FC Bayern M\u00fcnchen 4/5 + SC Paderborn 07 3/5 recent games over 1.5 \u2022 expected goals 2.86-0.81",
       "reason": "FC Bayern M\u00fcnchen 4/5 + SC Paderborn 07 3/5 recent games over 1.5 \u2022 expected goals 2.86-0.81",
-      "result": "PENDING"
+      "result": "LOST",
+      "finalScore": "1-0"
     },
     {
       "id": 558502,
@@ -38,7 +39,8 @@
       "formDetail": "Bologna FC 1909 4/5 + AS Roma 5/5 recent games over 1.5 \u2022 expected goals 1.13-2.36",
       "explanation": "Bologna FC 1909 4/5 + AS Roma 5/5 recent games over 1.5 \u2022 expected goals 1.13-2.36",
       "reason": "Bologna FC 1909 4/5 + AS Roma 5/5 recent games over 1.5 \u2022 expected goals 1.13-2.36",
-      "result": "PENDING"
+      "result": "LOST",
+      "finalScore": "1-0"
     }
   ]
 }
