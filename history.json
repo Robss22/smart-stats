@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-05",
+    "picks": [
+      {
+        "id": 564772,
+        "match": "Real Racing Club de Santander vs RC Deportivo La Coru\u00f1a",
+        "competition": "Primera Division",
+        "utcDate": "2026-12-05T13:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 86,
+        "fairOdds": 1.17,
+        "result": "WON",
+        "finalScore": "1-2"
+      },
+      {
+        "id": 560673,
+        "match": "Manchester United FC vs Coventry City FC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-05T15:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 88,
+        "fairOdds": 1.13,
+        "result": "PENDING"
+      },
+      {
+        "id": 558501,
+        "match": "Frosinone Calcio vs FC Internazionale Milano",
+        "competition": "Serie A",
+        "utcDate": "2026-12-05T17:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 88,
+        "fairOdds": 1.13,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "picks": [
       {
