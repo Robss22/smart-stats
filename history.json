@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-06",
+    "picks": [
+      {
+        "id": 565880,
+        "match": "SV 07 Elversberg vs VfB Stuttgart",
+        "competition": "Bundesliga",
+        "utcDate": "2026-12-06T16:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 82,
+        "fairOdds": 1.22,
+        "result": "PENDING"
+      },
+      {
+        "id": 558500,
+        "match": "Juventus FC vs Udinese Calcio",
+        "competition": "Serie A",
+        "utcDate": "2026-12-06T17:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 80,
+        "fairOdds": 1.25,
+        "result": "PENDING"
+      },
+      {
+        "id": 558505,
+        "match": "AC Milan vs Parma Calcio 1913",
+        "competition": "Serie A",
+        "utcDate": "2026-12-06T19:45:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 86,
+        "fairOdds": 1.17,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "picks": [
       {
