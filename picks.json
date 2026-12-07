@@ -59,7 +59,8 @@
       "formDetail": "AC Milan 4/5 + Parma Calcio 1913 4/5 recent games over 1.5 \u2022 expected goals 2.56-1.09",
       "explanation": "AC Milan 4/5 + Parma Calcio 1913 4/5 recent games over 1.5 \u2022 expected goals 2.56-1.09",
       "reason": "AC Milan 4/5 + Parma Calcio 1913 4/5 recent games over 1.5 \u2022 expected goals 2.56-1.09",
-      "result": "PENDING"
+      "result": "LOST",
+      "finalScore": "1-0"
     }
   ]
 }
