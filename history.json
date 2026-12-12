@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-12",
+    "picks": [
+      {
+        "id": 565890,
+        "match": "1. FC K\u00f6ln vs RB Leipzig",
+        "competition": "Bundesliga",
+        "utcDate": "2026-12-12T14:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 91,
+        "fairOdds": 1.1,
+        "result": "PENDING"
+      },
+      {
+        "id": 564779,
+        "match": "M\u00e1laga CF vs FC Barcelona",
+        "competition": "Primera Division",
+        "utcDate": "2026-12-12T17:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 94,
+        "fairOdds": 1.06,
+        "result": "PENDING"
+      },
+      {
+        "id": 564785,
+        "match": "Real Betis Balompi\u00e9 vs Real Racing Club de Santander",
+        "competition": "Primera Division",
+        "utcDate": "2026-12-12T20:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 88,
+        "fairOdds": 1.13,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "picks": [
       {

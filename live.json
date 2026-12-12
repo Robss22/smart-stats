@@ -1,1 +1,20 @@
-{}
+{
+  "565890": {
+    "status": "TIMED",
+    "score": {},
+    "minute": "",
+    "utcDate": "2026-12-12T14:30:00Z"
+  },
+  "564779": {
+    "status": "TIMED",
+    "score": {},
+    "minute": "",
+    "utcDate": "2026-12-12T17:30:00Z"
+  },
+  "564785": {
+    "status": "TIMED",
+    "score": {},
+    "minute": "",
+    "utcDate": "2026-12-12T20:00:00Z"
+  }
+}
