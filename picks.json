@@ -19,7 +19,8 @@
       "formDetail": "1. FC K\u00f6ln 5/5 + RB Leipzig 5/5 recent games over 1.5 \u2022 expected goals 2.16-1.39",
       "explanation": "1. FC K\u00f6ln 5/5 + RB Leipzig 5/5 recent games over 1.5 \u2022 expected goals 2.16-1.39",
       "reason": "1. FC K\u00f6ln 5/5 + RB Leipzig 5/5 recent games over 1.5 \u2022 expected goals 2.16-1.39",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "4-1"
     },
     {
       "id": 564779,
@@ -38,7 +39,8 @@
       "formDetail": "M\u00e1laga CF 4/5 + FC Barcelona 5/5 recent games over 1.5 \u2022 expected goals 1.14-3.83",
       "explanation": "M\u00e1laga CF 4/5 + FC Barcelona 5/5 recent games over 1.5 \u2022 expected goals 1.14-3.83",
       "reason": "M\u00e1laga CF 4/5 + FC Barcelona 5/5 recent games over 1.5 \u2022 expected goals 1.14-3.83",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "0-6"
     },
     {
       "id": 564785,
@@ -57,7 +59,8 @@
       "formDetail": "Real Betis Balompi\u00e9 4/5 + Real Racing Club de Santander 5/5 recent games over 1.5 \u2022 expected goals 2.36-1.28",
       "explanation": "Real Betis Balompi\u00e9 4/5 + Real Racing Club de Santander 5/5 recent games over 1.5 \u2022 expected goals 2.36-1.28",
       "reason": "Real Betis Balompi\u00e9 4/5 + Real Racing Club de Santander 5/5 recent games over 1.5 \u2022 expected goals 2.36-1.28",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "1-1"
     }
   ]
 }
