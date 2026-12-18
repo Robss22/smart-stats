@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-18",
+    "picks": [
+      {
+        "id": 558482,
+        "match": "Frosinone Calcio vs SS Lazio",
+        "competition": "Serie A",
+        "utcDate": "2026-12-18T17:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 87,
+        "fairOdds": 1.15,
+        "result": "PENDING"
+      },
+      {
+        "id": 565894,
+        "match": "FC Bayern M\u00fcnchen vs SV Werder Bremen",
+        "competition": "Bundesliga",
+        "utcDate": "2026-12-18T19:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 84,
+        "fairOdds": 1.19,
+        "result": "PENDING"
+      },
+      {
+        "id": 558486,
+        "match": "US Lecce vs FC Internazionale Milano",
+        "competition": "Serie A",
+        "utcDate": "2026-12-18T19:45:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 87,
+        "fairOdds": 1.15,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "picks": [
       {

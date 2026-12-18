@@ -1,5 +1,63 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T13:57:49+00:00",
-  "picks": []
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T13:38:04+00:00",
+  "picks": [
+    {
+      "id": 558482,
+      "match": "Frosinone Calcio vs SS Lazio",
+      "competition": "Serie A",
+      "utcDate": "2026-12-18T17:30:00Z",
+      "time": "2026-12-18T17:30:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 87,
+      "confidence": 87,
+      "percent": 87,
+      "xg": 3.47,
+      "fairOdds": 1.15,
+      "formDetail": "Frosinone Calcio 4/5 + SS Lazio 5/5 recent games over 1.5 \u2022 expected goals 1.63-1.84",
+      "explanation": "Frosinone Calcio 4/5 + SS Lazio 5/5 recent games over 1.5 \u2022 expected goals 1.63-1.84",
+      "reason": "Frosinone Calcio 4/5 + SS Lazio 5/5 recent games over 1.5 \u2022 expected goals 1.63-1.84",
+      "result": "PENDING"
+    },
+    {
+      "id": 565894,
+      "match": "FC Bayern M\u00fcnchen vs SV Werder Bremen",
+      "competition": "Bundesliga",
+      "utcDate": "2026-12-18T19:30:00Z",
+      "time": "2026-12-18T19:30:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 84,
+      "confidence": 84,
+      "percent": 84,
+      "xg": 3.91,
+      "fairOdds": 1.19,
+      "formDetail": "FC Bayern M\u00fcnchen 3/5 + SV Werder Bremen 4/5 recent games over 1.5 \u2022 expected goals 2.82-1.09",
+      "explanation": "FC Bayern M\u00fcnchen 3/5 + SV Werder Bremen 4/5 recent games over 1.5 \u2022 expected goals 2.82-1.09",
+      "reason": "FC Bayern M\u00fcnchen 3/5 + SV Werder Bremen 4/5 recent games over 1.5 \u2022 expected goals 2.82-1.09",
+      "result": "PENDING"
+    },
+    {
+      "id": 558486,
+      "match": "US Lecce vs FC Internazionale Milano",
+      "competition": "Serie A",
+      "utcDate": "2026-12-18T19:45:00Z",
+      "time": "2026-12-18T19:45:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 87,
+      "confidence": 87,
+      "percent": 87,
+      "xg": 3.89,
+      "fairOdds": 1.15,
+      "formDetail": "US Lecce 3/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 1.36-2.52",
+      "explanation": "US Lecce 3/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 1.36-2.52",
+      "reason": "US Lecce 3/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 1.36-2.52",
+      "result": "PENDING"
+    }
+  ]
 }
