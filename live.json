@@ -1,13 +1,35 @@
 {
   "565896": {
-    "status": "TIMED",
-    "score": {},
+    "status": "IN_PLAY",
+    "score": {
+      "winner": "HOME_TEAM",
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": 2,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 0
+      }
+    },
     "minute": "",
     "utcDate": "2026-12-19T14:30:00Z"
   },
   "565895": {
     "status": "TIMED",
-    "score": {},
+    "score": {
+      "winner": null,
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": null,
+        "away": null
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      }
+    },
     "minute": "",
     "utcDate": "2026-12-19T14:30:00Z"
   },
