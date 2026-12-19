@@ -39,7 +39,8 @@
       "formDetail": "FC Bayern M\u00fcnchen 3/5 + SV Werder Bremen 4/5 recent games over 1.5 \u2022 expected goals 2.82-1.09",
       "explanation": "FC Bayern M\u00fcnchen 3/5 + SV Werder Bremen 4/5 recent games over 1.5 \u2022 expected goals 2.82-1.09",
       "reason": "FC Bayern M\u00fcnchen 3/5 + SV Werder Bremen 4/5 recent games over 1.5 \u2022 expected goals 2.82-1.09",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "2-0"
     },
     {
       "id": 558486,
@@ -58,7 +59,8 @@
       "formDetail": "US Lecce 3/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 1.36-2.52",
       "explanation": "US Lecce 3/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 1.36-2.52",
       "reason": "US Lecce 3/5 + FC Internazionale Milano 5/5 recent games over 1.5 \u2022 expected goals 1.36-2.52",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "1-5"
     }
   ]
 }
