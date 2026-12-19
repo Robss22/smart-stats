@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-19",
+    "picks": [
+      {
+        "id": 565896,
+        "match": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
+        "competition": "Bundesliga",
+        "utcDate": "2026-12-19T14:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 91,
+        "fairOdds": 1.1,
+        "result": "PENDING"
+      },
+      {
+        "id": 565895,
+        "match": "SV 07 Elversberg vs Hamburger SV",
+        "competition": "Bundesliga",
+        "utcDate": "2026-12-19T14:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 88,
+        "fairOdds": 1.14,
+        "result": "PENDING"
+      },
+      {
+        "id": 564793,
+        "match": "FC Barcelona vs Real Sociedad de F\u00fatbol",
+        "competition": "Primera Division",
+        "utcDate": "2026-12-19T20:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 98,
+        "fairOdds": 1.02,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "picks": [
       {

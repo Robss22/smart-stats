@@ -1,53 +1,20 @@
 {
-  "558482": {
-    "status": "FINISHED",
-    "score": {
-      "winner": "AWAY_TEAM",
-      "duration": "REGULAR",
-      "fullTime": {
-        "home": 2,
-        "away": 6
-      },
-      "halfTime": {
-        "home": 0,
-        "away": 2
-      }
-    },
+  "565896": {
+    "status": "TIMED",
+    "score": {},
     "minute": "",
-    "utcDate": "2026-12-18T17:30:00Z"
+    "utcDate": "2026-12-19T14:30:00Z"
   },
-  "565894": {
-    "status": "FINISHED",
-    "score": {
-      "winner": "HOME_TEAM",
-      "duration": "REGULAR",
-      "fullTime": {
-        "home": 2,
-        "away": 0
-      },
-      "halfTime": {
-        "home": 1,
-        "away": 0
-      }
-    },
+  "565895": {
+    "status": "TIMED",
+    "score": {},
     "minute": "",
-    "utcDate": "2026-12-18T19:30:00Z"
+    "utcDate": "2026-12-19T14:30:00Z"
   },
-  "558486": {
-    "status": "FINISHED",
-    "score": {
-      "winner": "AWAY_TEAM",
-      "duration": "REGULAR",
-      "fullTime": {
-        "home": 1,
-        "away": 5
-      },
-      "halfTime": {
-        "home": 0,
-        "away": 3
-      }
-    },
+  "564793": {
+    "status": "TIMED",
+    "score": {},
     "minute": "",
-    "utcDate": "2026-12-18T19:45:00Z"
+    "utcDate": "2026-12-19T20:00:00Z"
   }
 }
