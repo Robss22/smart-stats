@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-20",
+    "picks": [
+      {
+        "id": 560699,
+        "match": "Arsenal FC vs Manchester United FC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-20T16:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 86,
+        "fairOdds": 1.16,
+        "result": "PENDING"
+      },
+      {
+        "id": 565900,
+        "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
+        "competition": "Bundesliga",
+        "utcDate": "2026-12-20T16:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 83,
+        "fairOdds": 1.21,
+        "result": "PENDING"
+      },
+      {
+        "id": 558485,
+        "match": "Genoa CFC vs Udinese Calcio",
+        "competition": "Serie A",
+        "utcDate": "2026-12-20T17:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 84,
+        "fairOdds": 1.19,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "picks": [
       {
