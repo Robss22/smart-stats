@@ -38,7 +38,8 @@
       "formDetail": "1. FC Union Berlin 5/5 + TSG 1899 Hoffenheim 4/5 recent games over 1.5 \u2022 expected goals 1.48-1.48",
       "explanation": "1. FC Union Berlin 5/5 + TSG 1899 Hoffenheim 4/5 recent games over 1.5 \u2022 expected goals 1.48-1.48",
       "reason": "1. FC Union Berlin 5/5 + TSG 1899 Hoffenheim 4/5 recent games over 1.5 \u2022 expected goals 1.48-1.48",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "1-5"
     },
     {
       "id": 558485,
@@ -57,7 +58,8 @@
       "formDetail": "Genoa CFC 5/5 + Udinese Calcio 4/5 recent games over 1.5 \u2022 expected goals 1.71-1.39",
       "explanation": "Genoa CFC 5/5 + Udinese Calcio 4/5 recent games over 1.5 \u2022 expected goals 1.71-1.39",
       "reason": "Genoa CFC 5/5 + Udinese Calcio 4/5 recent games over 1.5 \u2022 expected goals 1.71-1.39",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "0-2"
     }
   ]
 }
