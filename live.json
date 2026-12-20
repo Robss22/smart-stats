@@ -1,13 +1,35 @@
 {
   "560699": {
     "status": "TIMED",
-    "score": {},
+    "score": {
+      "winner": null,
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": null,
+        "away": null
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      }
+    },
     "minute": "",
     "utcDate": "2026-12-20T16:30:00Z"
   },
   "565900": {
     "status": "TIMED",
-    "score": {},
+    "score": {
+      "winner": null,
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": null,
+        "away": null
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      }
+    },
     "minute": "",
     "utcDate": "2026-12-20T16:30:00Z"
   },
