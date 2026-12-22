@@ -1,46 +1,5 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T16:36:49+00:00",
-  "picks": [
-    {
-      "id": 560701,
-      "match": "Chelsea FC vs Aston Villa FC",
-      "competition": "Premier League",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "time": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
-      "market": "Over 1.5 Goals",
-      "pick": "Over 1.5 Goals",
-      "prob": 92,
-      "confidence": 92,
-      "percent": 92,
-      "xg": 4.24,
-      "fairOdds": 1.09,
-      "formDetail": "Chelsea FC 5/5 + Aston Villa FC 4/5 recent games over 1.5 \u2022 expected goals 2.12-2.12",
-      "explanation": "Chelsea FC 5/5 + Aston Villa FC 4/5 recent games over 1.5 \u2022 expected goals 2.12-2.12",
-      "reason": "Chelsea FC 5/5 + Aston Villa FC 4/5 recent games over 1.5 \u2022 expected goals 2.12-2.12",
-      "result": "WON",
-      "finalScore": "0-2"
-    },
-    {
-      "id": 564788,
-      "match": "Athletic Club vs Real Betis Balompi\u00e9",
-      "competition": "Primera Division",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "time": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
-      "market": "Over 1.5 Goals",
-      "pick": "Over 1.5 Goals",
-      "prob": 79,
-      "confidence": 79,
-      "percent": 79,
-      "xg": 2.87,
-      "fairOdds": 1.27,
-      "formDetail": "Athletic Club 4/5 + Real Betis Balompi\u00e9 4/5 recent games over 1.5 \u2022 expected goals 1.55-1.31",
-      "explanation": "Athletic Club 4/5 + Real Betis Balompi\u00e9 4/5 recent games over 1.5 \u2022 expected goals 1.55-1.31",
-      "reason": "Athletic Club 4/5 + Real Betis Balompi\u00e9 4/5 recent games over 1.5 \u2022 expected goals 1.55-1.31",
-      "result": "WON",
-      "finalScore": "2-1"
-    }
-  ]
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T14:47:09+00:00",
+  "picks": []
 }
