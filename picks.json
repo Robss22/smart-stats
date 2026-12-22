@@ -19,7 +19,8 @@
       "formDetail": "Chelsea FC 5/5 + Aston Villa FC 4/5 recent games over 1.5 \u2022 expected goals 2.12-2.12",
       "explanation": "Chelsea FC 5/5 + Aston Villa FC 4/5 recent games over 1.5 \u2022 expected goals 2.12-2.12",
       "reason": "Chelsea FC 5/5 + Aston Villa FC 4/5 recent games over 1.5 \u2022 expected goals 2.12-2.12",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "0-2"
     },
     {
       "id": 564788,
@@ -38,7 +39,8 @@
       "formDetail": "Athletic Club 4/5 + Real Betis Balompi\u00e9 4/5 recent games over 1.5 \u2022 expected goals 1.55-1.31",
       "explanation": "Athletic Club 4/5 + Real Betis Balompi\u00e9 4/5 recent games over 1.5 \u2022 expected goals 1.55-1.31",
       "reason": "Athletic Club 4/5 + Real Betis Balompi\u00e9 4/5 recent games over 1.5 \u2022 expected goals 1.55-1.31",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "2-1"
     }
   ]
 }
