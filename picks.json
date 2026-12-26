@@ -1,5 +1,63 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T14:30:26+00:00",
-  "picks": []
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T13:57:20+00:00",
+  "picks": [
+    {
+      "id": 560711,
+      "match": "Ipswich Town FC vs Brentford FC",
+      "competition": "Premier League",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "time": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 85,
+      "confidence": 85,
+      "percent": 85,
+      "xg": 2.94,
+      "fairOdds": 1.17,
+      "formDetail": "Ipswich Town FC 5/5 + Brentford FC 5/5 recent games over 1.5 \u2022 expected goals 1.14-1.80",
+      "explanation": "Ipswich Town FC 5/5 + Brentford FC 5/5 recent games over 1.5 \u2022 expected goals 1.14-1.80",
+      "reason": "Ipswich Town FC 5/5 + Brentford FC 5/5 recent games over 1.5 \u2022 expected goals 1.14-1.80",
+      "result": "PENDING"
+    },
+    {
+      "id": 560709,
+      "match": "Tottenham Hotspur FC vs AFC Bournemouth",
+      "competition": "Premier League",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "time": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 84,
+      "confidence": 84,
+      "percent": 84,
+      "xg": 3.07,
+      "fairOdds": 1.19,
+      "formDetail": "Tottenham Hotspur FC 5/5 + AFC Bournemouth 4/5 recent games over 1.5 \u2022 expected goals 1.74-1.33",
+      "explanation": "Tottenham Hotspur FC 5/5 + AFC Bournemouth 4/5 recent games over 1.5 \u2022 expected goals 1.74-1.33",
+      "reason": "Tottenham Hotspur FC 5/5 + AFC Bournemouth 4/5 recent games over 1.5 \u2022 expected goals 1.74-1.33",
+      "result": "PENDING"
+    },
+    {
+      "id": 560705,
+      "match": "Everton FC vs Sunderland AFC",
+      "competition": "Premier League",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "time": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 81,
+      "confidence": 81,
+      "percent": 81,
+      "xg": 2.8,
+      "fairOdds": 1.24,
+      "formDetail": "Everton FC 5/5 + Sunderland AFC 4/5 recent games over 1.5 \u2022 expected goals 1.74-1.06",
+      "explanation": "Everton FC 5/5 + Sunderland AFC 4/5 recent games over 1.5 \u2022 expected goals 1.74-1.06",
+      "reason": "Everton FC 5/5 + Sunderland AFC 4/5 recent games over 1.5 \u2022 expected goals 1.74-1.06",
+      "result": "PENDING"
+    }
+  ]
 }

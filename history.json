@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-26",
+    "picks": [
+      {
+        "id": 560711,
+        "match": "Ipswich Town FC vs Brentford FC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-26T15:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 85,
+        "fairOdds": 1.17,
+        "result": "PENDING"
+      },
+      {
+        "id": 560709,
+        "match": "Tottenham Hotspur FC vs AFC Bournemouth",
+        "competition": "Premier League",
+        "utcDate": "2026-12-26T15:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 84,
+        "fairOdds": 1.19,
+        "result": "PENDING"
+      },
+      {
+        "id": 560705,
+        "match": "Everton FC vs Sunderland AFC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-26T15:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 81,
+        "fairOdds": 1.24,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "picks": [
       {
