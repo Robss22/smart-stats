@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-27",
+    "picks": [
+      {
+        "id": 560703,
+        "match": "Manchester United FC vs Nottingham Forest FC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-27T16:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 88,
+        "fairOdds": 1.14,
+        "result": "PENDING"
+      },
+      {
+        "id": 560704,
+        "match": "Crystal Palace FC vs Arsenal FC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-27T19:00:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 86,
+        "fairOdds": 1.17,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "picks": [
       {
