@@ -1,7 +1,18 @@
 {
   "560703": {
-    "status": "TIMED",
-    "score": {},
+    "status": "PAUSED",
+    "score": {
+      "winner": "DRAW",
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 0
+      }
+    },
     "minute": "",
     "utcDate": "2026-12-27T16:30:00Z"
   },
