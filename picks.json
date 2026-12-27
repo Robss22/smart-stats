@@ -19,7 +19,8 @@
       "formDetail": "Manchester United FC 5/5 + Nottingham Forest FC 4/5 recent games over 1.5 \u2022 expected goals 1.84-1.70",
       "explanation": "Manchester United FC 5/5 + Nottingham Forest FC 4/5 recent games over 1.5 \u2022 expected goals 1.84-1.70",
       "reason": "Manchester United FC 5/5 + Nottingham Forest FC 4/5 recent games over 1.5 \u2022 expected goals 1.84-1.70",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "2-0"
     },
     {
       "id": 560704,
@@ -38,7 +39,8 @@
       "formDetail": "Crystal Palace FC 5/5 + Arsenal FC 5/5 recent games over 1.5 \u2022 expected goals 1.17-1.78",
       "explanation": "Crystal Palace FC 5/5 + Arsenal FC 5/5 recent games over 1.5 \u2022 expected goals 1.17-1.78",
       "reason": "Crystal Palace FC 5/5 + Arsenal FC 5/5 recent games over 1.5 \u2022 expected goals 1.17-1.78",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "1-1"
     }
   ]
 }
