@@ -1,46 +1,5 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T14:12:54+00:00",
-  "picks": [
-    {
-      "id": 560703,
-      "match": "Manchester United FC vs Nottingham Forest FC",
-      "competition": "Premier League",
-      "utcDate": "2026-12-27T16:30:00Z",
-      "time": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
-      "market": "Over 1.5 Goals",
-      "pick": "Over 1.5 Goals",
-      "prob": 88,
-      "confidence": 88,
-      "percent": 88,
-      "xg": 3.55,
-      "fairOdds": 1.14,
-      "formDetail": "Manchester United FC 5/5 + Nottingham Forest FC 4/5 recent games over 1.5 \u2022 expected goals 1.84-1.70",
-      "explanation": "Manchester United FC 5/5 + Nottingham Forest FC 4/5 recent games over 1.5 \u2022 expected goals 1.84-1.70",
-      "reason": "Manchester United FC 5/5 + Nottingham Forest FC 4/5 recent games over 1.5 \u2022 expected goals 1.84-1.70",
-      "result": "WON",
-      "finalScore": "2-0"
-    },
-    {
-      "id": 560704,
-      "match": "Crystal Palace FC vs Arsenal FC",
-      "competition": "Premier League",
-      "utcDate": "2026-12-27T19:00:00Z",
-      "time": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
-      "market": "Over 1.5 Goals",
-      "pick": "Over 1.5 Goals",
-      "prob": 86,
-      "confidence": 86,
-      "percent": 86,
-      "xg": 2.95,
-      "fairOdds": 1.17,
-      "formDetail": "Crystal Palace FC 5/5 + Arsenal FC 5/5 recent games over 1.5 \u2022 expected goals 1.17-1.78",
-      "explanation": "Crystal Palace FC 5/5 + Arsenal FC 5/5 recent games over 1.5 \u2022 expected goals 1.17-1.78",
-      "reason": "Crystal Palace FC 5/5 + Arsenal FC 5/5 recent games over 1.5 \u2022 expected goals 1.17-1.78",
-      "result": "WON",
-      "finalScore": "1-1"
-    }
-  ]
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T17:29:09+00:00",
+  "picks": []
 }
