@@ -1,5 +1,25 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T17:29:09+00:00",
-  "picks": []
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T15:36:57+00:00",
+  "picks": [
+    {
+      "id": 560720,
+      "match": "Everton FC vs Manchester City FC",
+      "competition": "Premier League",
+      "utcDate": "2026-12-29T20:15:00Z",
+      "time": "2026-12-29T20:15:00Z",
+      "status": "TIMED",
+      "market": "Over 1.5 Goals",
+      "pick": "Over 1.5 Goals",
+      "prob": 85,
+      "confidence": 85,
+      "percent": 85,
+      "xg": 2.9,
+      "fairOdds": 1.18,
+      "formDetail": "Everton FC 5/5 + Manchester City FC 5/5 recent games over 1.5 \u2022 expected goals 1.29-1.61",
+      "explanation": "Everton FC 5/5 + Manchester City FC 5/5 recent games over 1.5 \u2022 expected goals 1.29-1.61",
+      "reason": "Everton FC 5/5 + Manchester City FC 5/5 recent games over 1.5 \u2022 expected goals 1.29-1.61",
+      "result": "PENDING"
+    }
+  ]
 }
