@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-30",
+    "picks": [
+      {
+        "id": 560717,
+        "match": "Manchester United FC vs Sunderland AFC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-30T19:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 87,
+        "fairOdds": 1.15,
+        "result": "PENDING"
+      },
+      {
+        "id": 560721,
+        "match": "Crystal Palace FC vs AFC Bournemouth",
+        "competition": "Premier League",
+        "utcDate": "2026-12-30T19:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 86,
+        "fairOdds": 1.16,
+        "result": "PENDING"
+      },
+      {
+        "id": 560713,
+        "match": "Coventry City FC vs Brentford FC",
+        "competition": "Premier League",
+        "utcDate": "2026-12-30T19:30:00Z",
+        "market": "Over 1.5 Goals",
+        "prob": 85,
+        "fairOdds": 1.17,
+        "result": "PENDING"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "picks": [
       {

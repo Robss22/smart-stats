@@ -1,19 +1,20 @@
 {
-  "560720": {
-    "status": "FINISHED",
-    "score": {
-      "winner": "DRAW",
-      "duration": "REGULAR",
-      "fullTime": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": 0,
-        "away": 0
-      }
-    },
+  "560717": {
+    "status": "TIMED",
+    "score": {},
     "minute": "",
-    "utcDate": "2026-12-29T20:15:00Z"
+    "utcDate": "2026-12-30T19:30:00Z"
+  },
+  "560721": {
+    "status": "TIMED",
+    "score": {},
+    "minute": "",
+    "utcDate": "2026-12-30T19:30:00Z"
+  },
+  "560713": {
+    "status": "TIMED",
+    "score": {},
+    "minute": "",
+    "utcDate": "2026-12-30T19:30:00Z"
   }
 }
