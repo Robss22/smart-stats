@@ -1,7 +1,18 @@
 {
   "560720": {
-    "status": "TIMED",
-    "score": {},
+    "status": "FINISHED",
+    "score": {
+      "winner": "DRAW",
+      "duration": "REGULAR",
+      "fullTime": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 0
+      }
+    },
     "minute": "",
     "utcDate": "2026-12-29T20:15:00Z"
   }
