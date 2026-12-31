@@ -19,7 +19,8 @@
       "formDetail": "Manchester United FC 5/5 + Sunderland AFC 4/5 recent games over 1.5 \u2022 expected goals 1.82-1.56",
       "explanation": "Manchester United FC 5/5 + Sunderland AFC 4/5 recent games over 1.5 \u2022 expected goals 1.82-1.56",
       "reason": "Manchester United FC 5/5 + Sunderland AFC 4/5 recent games over 1.5 \u2022 expected goals 1.82-1.56",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "2-0"
     },
     {
       "id": 560721,
@@ -38,7 +39,8 @@
       "formDetail": "Crystal Palace FC 5/5 + AFC Bournemouth 3/5 recent games over 1.5 \u2022 expected goals 1.78-2.02",
       "explanation": "Crystal Palace FC 5/5 + AFC Bournemouth 3/5 recent games over 1.5 \u2022 expected goals 1.78-2.02",
       "reason": "Crystal Palace FC 5/5 + AFC Bournemouth 3/5 recent games over 1.5 \u2022 expected goals 1.78-2.02",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "0-2"
     },
     {
       "id": 560713,
@@ -57,7 +59,8 @@
       "formDetail": "Coventry City FC 5/5 + Brentford FC 4/5 recent games over 1.5 \u2022 expected goals 1.19-2.03",
       "explanation": "Coventry City FC 5/5 + Brentford FC 4/5 recent games over 1.5 \u2022 expected goals 1.19-2.03",
       "reason": "Coventry City FC 5/5 + Brentford FC 4/5 recent games over 1.5 \u2022 expected goals 1.19-2.03",
-      "result": "PENDING"
+      "result": "WON",
+      "finalScore": "1-3"
     }
   ]
 }
